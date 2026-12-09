@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+type: dataset
+title: "Cake-cutting applied to genomic fragments with repeated sequences"
+abstract: >-
+  Poster and abstract presented at the XV Argentinian Conference in
+  Bioinformatics and Computational Biology (XVCAB2C), 2026.
+authors:
+  - given-names: Iván
+    family-names: Fernández
+    affiliation: Universidad Nacional de General Sarmiento
+    orcid: "https://orcid.org/0009-0001-2987-5244"
+  - given-names: Javier
+    family-names: Marenco
+    affiliation: Universidad Torcuato Di Tella
+    orcid: "https://orcid.org/0000-0003-2694-4758"
+  - given-names: Tomás
+    family-names: Tetzlaff
+    affiliation: Universidad Nacional de General Sarmiento
+license: CC-BY-4.0
+repository-code: "https://github.com/DerivadaDX/cake-cutting-genomic-fragments-a2b2c-2026"
+keywords:
+  - discrete cake-cutting
+  - envy-free allocation
+  - evolutionary algorithms
+  - repeated genomic sequences
+  - bioinformatics
+preferred-citation:
+  type: conference-paper
+  title: "Cake-cutting applied to genomic fragments with repeated sequences"
+  authors:
+    - given-names: Iván
+      family-names: Fernández
+      affiliation: Universidad Nacional de General Sarmiento
+      orcid: "https://orcid.org/0009-0001-2987-5244"
+    - given-names: Javier
+      family-names: Marenco
+      affiliation: Universidad Torcuato Di Tella
+      orcid: "https://orcid.org/0000-0003-2694-4758"
+    - given-names: Tomás
+      family-names: Tetzlaff
+      affiliation: Universidad Nacional de General Sarmiento
+  year: 2026
+  month: 11
+  conference:
+    name: "XV Argentinian Conference in Bioinformatics and Computational Biology (XVCAB2C)"
+    city: "Ciudad Autónoma de Buenos Aires"
+    country: AR
+    date-start: 2026-11-11
+    date-end: 2026-11-12
+  url: "https://2026.a2b2c.org.ar"

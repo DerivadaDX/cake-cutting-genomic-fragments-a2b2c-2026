@@ -1,5 +1,7 @@
 # Cake-cutting applied to genomic fragments with repeated sequences
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014552.svg)](https://doi.org/10.5281/zenodo.25014552)
+
 Poster and abstract presented at the **XV Argentinian Conference in Bioinformatics and Computational Biology
 (XVCAB2C)**, held on 11–12 November 2026 in Ciudad Autónoma de Buenos Aires, Argentina.
 
@@ -37,7 +39,14 @@ The evolutionary algorithm with squeezing is implemented in
 
 ## How to cite
 
-See [`CITATION.cff`](CITATION.cff), or use the "Cite this repository" button on GitHub.
+The poster and abstract are archived on Zenodo with DOI
+[10.5281/zenodo.25014552](https://doi.org/10.5281/zenodo.25014552):
+
+> Fernández, I., Marenco, J., & Tetzlaff, T. (2026). *Cake-cutting applied to genomic fragments with repeated
+> sequences* [Poster]. XV Argentinian Conference in Bioinformatics and Computational Biology (XVCAB2C), Ciudad Autónoma
+> de Buenos Aires, Argentina. https://doi.org/10.5281/zenodo.25014552
+
+See also [`CITATION.cff`](CITATION.cff), or use the "Cite this repository" button on GitHub.
 
 ## License
 

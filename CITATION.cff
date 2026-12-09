@@ -17,6 +17,7 @@ authors:
   - given-names: Tomás
     family-names: Tetzlaff
     affiliation: Universidad Nacional de General Sarmiento
+doi: 10.5281/zenodo.25014552
 license: CC-BY-4.0
 repository-code: "https://github.com/DerivadaDX/cake-cutting-genomic-fragments-a2b2c-2026"
 keywords:
@@ -40,6 +41,7 @@ preferred-citation:
     - given-names: Tomás
       family-names: Tetzlaff
       affiliation: Universidad Nacional de General Sarmiento
+  doi: 10.5281/zenodo.25014552
   year: 2026
   month: 11
   conference:

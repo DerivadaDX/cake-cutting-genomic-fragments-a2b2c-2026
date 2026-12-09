@@ -1,6 +1,8 @@
-# Cake-cutting applied to genomic fragments with repeated sequences
+<h1 align="center">Cake-cutting applied to genomic fragments with repeated sequences</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014552.svg)](https://doi.org/10.5281/zenodo.25014552)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25014552"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25014552.svg" alt="DOI"></a>
+</p>
 
 Poster and abstract presented at the **XV Argentinian Conference in Bioinformatics and Computational Biology
 (XVCAB2C)**, held on 11–12 November 2026 in Ciudad Autónoma de Buenos Aires, Argentina.
